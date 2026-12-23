@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-203826-7AE4-LiWangGeneralizedWBasisCoefficients",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "78cfb5aa4b8b13c466e6f0c99051d99cac43f77b0365c8c728bed3cfe19bf5ae",
+      "source": {
+        "revision": "302e13cd4c7f3dd8a2bb65f80d6db5dd66a101c7",
+        "path": "README.md",
+        "sha256": "2ef569dae2c9a0d944bcbd9b2737c5274388ad08038f8efc4dccb9dce474f6cc",
+        "authors": [
+          "Mao-Sheng Li",
+          "Yan-Ling Wang"
+        ],
+        "locator": "§5 p. 8, generalized W-basis definition preceding Lemma 3",
+        "prior_credit": "Li and Wang define the precise Pauli sum. Miyake and Briegel give earlier three-qubit W-basis geometry."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each N≥3, the signed bit-flip column formula is the matrix coefficient description of the prescribed Pauli tensor sum.",
+          "title": "Matrix coefficients of the generalized W basis",
+          "value": "Connect the source tensor formula to its independently usable coordinate specialization."
+        },
+        "zh": {
+          "statement": "对于每个 N≥3，原定 Pauli 张量和的矩阵系数由带符号的比特翻转公式给出。",
+          "title": "广义 W 基的矩阵系数",
+          "value": "连接原文张量定义与可独立使用的坐标表达式。"
+        }
+      }
+    }
+  }
 }
