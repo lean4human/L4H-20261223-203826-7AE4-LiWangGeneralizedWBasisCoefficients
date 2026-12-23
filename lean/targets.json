@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "78cfb5aa4b8b13c466e6f0c99051d99cac43f77b0365c8c728bed3cfe19bf5ae",
-      "source": {
-        "revision": "302e13cd4c7f3dd8a2bb65f80d6db5dd66a101c7",
-        "path": "README.md",
-        "sha256": "2ef569dae2c9a0d944bcbd9b2737c5274388ad08038f8efc4dccb9dce474f6cc",
-        "authors": [
-          "Mao-Sheng Li",
-          "Yan-Ling Wang"
-        ],
-        "locator": "§5 p. 8, generalized W-basis definition preceding Lemma 3",
-        "prior_credit": "Li and Wang define the precise Pauli sum. Miyake and Briegel give earlier three-qubit W-basis geometry."
-      },
       "reading": {
         "en": {
           "statement": "For each N≥3, the signed bit-flip column formula is the matrix coefficient description of the prescribed Pauli tensor sum.",
@@ -36,7 +23,44 @@
           "title": "广义 W 基的矩阵系数",
           "value": "连接原文张量定义与可独立使用的坐标表达式。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The candidate fixes the signed basis and exact physical bit order.",
+        "correspondence": {
+          "conclusion": "For each system with at least three qubits the signed bit-flip formula gives the matrix entries of the prescribed tensor Pauli sum.",
+          "correspondence": "The displayed definition or claim is represented in its actual finite coordinates.",
+          "definitions": "Finite computational tensor coordinates. See the exact source file for the block or Pauli definitions.",
+          "hypotheses": "At least three qubits, standard computational basis, and the Pauli sum in the source's physical factor order.",
+          "reviewer": "site-review-8y97nF7aGCvoFSxIY1f8W1laY2lsMvxgcnrWdgJX8-0",
+          "scope": "Only the exact §5 locator and its original dimension and cardinality conditions.",
+          "source_statement": "For each system with at least three qubits the signed bit-flip formula gives the matrix entries of the prescribed tensor Pauli sum."
+        },
+        "dependencies": "The signed coordinate formula identifies the prescribed Pauli operator with the later basis model. Strict Lean elaboration and static target validation passed.",
+        "domains": "Finite-dimensional complex Hilbert spaces or exact integers for the three-qubit table.",
+        "evidence": {
+          "audit_sha256": "12872f00f2be8d0f379ff6321388e2e1e08b1e39ffa171675f28d9797974e409",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a0e954ddd037c6dee9874f6f2aaddbe1ca9ae84d0b850b0e3bce6859c80a7892"
+        },
+        "nonvacuity": "The proposition specifies the actual states, matrices, or attaining-set cardinality described in the source.",
+        "preparer": "site-publication-302e13cd4c7f3dd8a2bb65f80d6db5dd66a101c7",
+        "reviewer": "site-review-8y97nF7aGCvoFSxIY1f8W1laY2lsMvxgcnrWdgJX8-0",
+        "source_sha256": "2ef569dae2c9a0d944bcbd9b2737c5274388ad08038f8efc4dccb9dce474f6cc",
+        "target_digest": "78cfb5aa4b8b13c466e6f0c99051d99cac43f77b0365c8c728bed3cfe19bf5ae"
+      },
+      "source": {
+        "authors": [
+          "Mao-Sheng Li",
+          "Yan-Ling Wang"
+        ],
+        "locator": "§5 p. 8, generalized W-basis definition preceding Lemma 3",
+        "path": "README.md",
+        "prior_credit": "Li and Wang define the precise Pauli sum. Miyake and Briegel give earlier three-qubit W-basis geometry.",
+        "revision": "302e13cd4c7f3dd8a2bb65f80d6db5dd66a101c7",
+        "sha256": "2ef569dae2c9a0d944bcbd9b2737c5274388ad08038f8efc4dccb9dce474f6cc"
+      },
+      "state": "ready",
+      "target_digest": "78cfb5aa4b8b13c466e6f0c99051d99cac43f77b0365c8c728bed3cfe19bf5ae"
     }
   }
 }
