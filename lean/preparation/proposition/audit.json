@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At N equal to three this becomes the eight-column table; at j equal to zero the prefix is empty and its sign is one. Nonmatching outputs give zero.",
+      "clause": "s5-05",
+      "conclusion": "Multiplying the scalar local entries leaves one possibly nonzero term for a given j, exactly when the output is the input with bit j flipped, carrying the required prefix sign.",
+      "definitions": "Each tensor coefficient uses X at index j, diagonal Z before j and diagonal identity after j; the sign is the parity of the true bits before j.",
+      "dependencies": "The comparison uses only the ordinary matrix coefficients of the printed tensor factors. No unproved stability or local-unitary result is assumed.",
+      "hypotheses": "The paper's lower bound N at least three is explicit. The basis-bit order agrees with the source order of the Z prefix followed by X and identities.",
+      "nonvacuity": "The domain includes N equal to three, and each input has N distinct one-bit flips, so equality tests both the nonzero signs and all off-support coordinates.",
+      "quantifiers": "Every natural n at least three and all pairs of functions from Fin n to Bool are quantified; these enumerate precisely every source basis coordinate.",
+      "scope_and_credit": "Li and Wang's generalized Pauli sum on p. 8 is the precise definition; the cited Miyake and Briegel work is earlier W-basis context.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a0e954ddd037c6dee9874f6f2aaddbe1ca9ae84d0b850b0e3bce6859c80a7892",
+  "repository": "lean4human/L4H-20261223-203826-7AE4-LiWangGeneralizedWBasisCoefficients",
+  "reviewer_operation": "site-review-8y97nF7aGCvoFSxIY1f8W1laY2lsMvxgcnrWdgJX8-0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source specifies all N tensor words and their columns. A product of local scalar matrix coefficients on the left and a signed one-flip sum on the right express the same operator in independent coordinate descriptions, for every input and output.",
+  "source_digest": "2ef569dae2c9a0d944bcbd9b2737c5274388ad08038f8efc4dccb9dce474f6cc",
+  "target_id": "proposition"
+}
